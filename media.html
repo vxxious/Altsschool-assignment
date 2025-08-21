@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About Me (Media)</title>
+</head>
+<body id="top">
+
+  <!-- Navigation -->
+  <nav>
+    <a href="index.html">Home</a> |
+    <a href="table.html">AltSchool Courses</a> |
+    <a href="media.html">About Me (Media)</a>
+  </nav>
+  <hr>
+
+  <h1>About Me in Media</h1>
+
+  <!-- Picture Element -->
+  <h2>Responsive Picture of Me</h2>
+  <picture>
+    <source srcset="me-small.jpg" media="(max-width: 600px)">
+    <source srcset="me-medium.jpg" media="(max-width: 1024px)">
+    <source srcset="me-large.jpg" media="(min-width: 1025px)">
+    <img src="me-large.jpg" alt="Picture of Oshone Omoh">
+  </picture>
+  <p>This picture changes based on whether you’re viewing on a phone, tablet, or laptop.</p>
+
+  <!-- Audio -->
+  <h2>Audio Introduction</h2>
+  <audio controls>
+    <source src="intro.ogg" type="audio/ogg">
+    <source src="intro.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+  <p>This is a short audio introduction about myself.</p>
+
+  <!-- Video -->
+  <h2>Video Message</h2>
+  <video width="400" controls>
+    <source src="intro.mp4" type="video/mp4">
+    <source src="intro.webm" type="video/webm">
+    Your browser does not support the video tag.
+  </video>
+  <p>A short video where I talk about my journey into frontend engineering.</p>
+
+  <!-- Iframe -->
+  <h2>Embedded Content</h2>
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+    title="YouTube video player" frameborder="0" 
+    allowfullscreen>
+  </iframe>
+  <p>Here is an embedded video for inspiration.</p>
+
+
+
+  <!-- Back to Top -->
+  <p><a href="#top">Back to Top</a></p>
+
+</body>
+</html>
